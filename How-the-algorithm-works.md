@@ -1,6 +1,6 @@
 # CPPN
 
-A CPPN (Compositional Pattern Producing Network) represents a mathematical function. It maps a multi-dimensional input to a single value. We use this approach to generate networks, in that we query the CPPN with a pair of coordinates. Each coordinate represents a single node of our network. By feeding the CPPN with two coordinates, we determine the connection weight between the two nodes (or, in case it is below a threshold, no connection at all). Other properties of the network can be calculated in the same way.
+A CPPN (Compositional Pattern Producing Network) represents a (multi-variate) mathematical function. It maps a multi-dimensional input to an output value (potentially multi-dimensional). We use this approach to generate networks, in that we query the CPPN with a pair of coordinates. Each coordinate represents a single node of our network. By feeding the CPPN with two coordinates, we determine the connection weight between the two nodes (or, in case it is below a threshold, no connection at all). Other properties of the network can be calculated in the same way.
 
 # Substrate / Placement
 
